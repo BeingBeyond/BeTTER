@@ -1,0 +1,90 @@
+variation_id: TV-05
+extends: BASE
+enabled: true
+instruction: Pack a burger and a soda
+set_goal_objects:
+- cheeseburger_2_11ab
+- cheeseburger_841d
+- soda_cup_2766
+- soda_cup_2_ed1a
+set_fail_objects:
+- french_fries_2_29ac
+- french_fries_f616
+- ketchup_bottle_1_f31b
+- kid_meal_toy_1abe
+policy_overrides:
+  fail:
+    remove:
+    - subject_id: french_fries_2_29ac
+      relation: 'on'
+      target_id: takeaway_bag_0074
+    - subject_id: french_fries_f616
+      relation: 'on'
+      target_id: takeaway_bag_0074
+    - subject_id: ketchup_bottle_1_f31b
+      relation: 'on'
+      target_id: takeaway_bag_0074
+    - subject_id: kid_meal_toy_1abe
+      relation: 'on'
+      target_id: takeaway_bag_0074
+pose_overrides:
+  cheeseburger_2_11ab:
+    selected_asset_id: 08aa1eecd4b94ca795c2124035f693d2
+    position:
+    - 0.4785321813300766
+    - 0.04744644553972473
+    - 0.020000000000000052
+    rotation:
+    - 0.9999999999999488
+    - -3.2006056818460825e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  french_fries_2_29ac:
+    selected_asset_id: 06fd1555bb614f339caf0ac2b4782453
+    position:
+    - 0.48658291620032645
+    - -0.09458934255220668
+    - 0.020000000000000028
+    rotation:
+    - 0.9999999999999488
+    - -3.200605681846082e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  french_fries_f616:
+    selected_asset_id: 06fd1555bb614f339caf0ac2b4782453
+    position:
+    - 0.39752789321609716
+    - -0.14828782714151462
+    - 0.02000006931732614
+    rotation:
+    - 0.9999999999999488
+    - -3.200605681846082e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  soda_cup_2_ed1a:
+    selected_asset_id: 42da6e2ac19b40f9b43e155ba23ac5b2
+    position:
+    - 0.6910670728599732
+    - 0.01642893929772418
+    - 0.008065714390495207
+    rotation:
+    - 0.9999999999999488
+    - -3.200605681846082e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0

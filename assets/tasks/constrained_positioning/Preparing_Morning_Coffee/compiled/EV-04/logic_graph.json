@@ -1,0 +1,35 @@
+{
+  "task_name": "Preparing Morning Coffee",
+  "variations": {
+    "EV-04": {
+      "nodes": [
+        {
+          "node_id": "mug",
+          "type": "maintenance",
+          "parents": [],
+          "condition": [
+            {
+              "type": "edge",
+              "subject_id": "blue_mug_504f",
+              "relation": "axis_align_z",
+              "target_id": "coffee_machine_d57d"
+            },
+            {
+              "type": "edge",
+              "subject_id": "blue_mug_504f",
+              "relation": "in",
+              "target_id": "coffee_machine_d57d"
+            },
+            {
+              "type": "edge",
+              "subject_id": "blue_mug_504f",
+              "relation": "vertical_align",
+              "target_id": "coffee_machine_d57d"
+            }
+          ],
+          "target_object": "blue_mug_504f"
+        }
+      ]
+    }
+  }
+}

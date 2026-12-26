@@ -24,7 +24,7 @@ class RetrievalInput:
     prompt: str
     top_k: int = 10
     offset: int = 0
-    download_dir: str = "/share/tmp/downloads"
+    download_dir: str = "/tmp/better_curation/downloads"
     download_timeout_seconds: float = 120.0
     download_workers: int = 4
     filters: Optional[FilterChain] = None
@@ -41,7 +41,7 @@ class PhysicsPreparationConfig:
     use_coacd: bool = True
     coacd_threshold: float = 0.05
     convert_timeout_seconds: float = 180.0
-    temp_usd_dir: Optional[Path] = Path("/share/tmp")
+    temp_usd_dir: Optional[Path] = Path("/tmp/better_curation")
     cleanup_temp: bool = True
     keep_temp_on_failure: bool = False
     bake_transforms_to_mesh: bool = True
@@ -72,7 +72,7 @@ class PhysicsPreprocessInput:
     use_coacd: bool = True
     coacd_threshold: float = 0.05
     convert_timeout_seconds: float = 180.0
-    temp_usd_dir: Optional[Path] = Path("/share/tmp")
+    temp_usd_dir: Optional[Path] = Path("/tmp/better_curation")
     cleanup_temp: bool = True
     keep_temp_on_failure: bool = False
     bake_transforms_to_mesh: bool = True
@@ -120,7 +120,7 @@ class EditorSessionRequest:
     session_dir: Path
     session_id: Optional[str] = None
     mode: Literal["preview", "editable"] = "editable"
-    temp_usd_dir: Optional[Path] = Path("/share/tmp")
+    temp_usd_dir: Optional[Path] = Path("/tmp/better_curation")
     convert_timeout_seconds: float = 180.0
     root_prim_name: str = "Object"
     flatten_for_edit: bool = True

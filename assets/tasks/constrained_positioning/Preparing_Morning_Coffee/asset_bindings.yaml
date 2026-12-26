@@ -1,0 +1,204 @@
+task_id: Preparing_Morning_Coffee
+template_type: constrained_positioning
+bindings:
+  blue_mug_504f:
+    semantic_name: blue_mug
+    candidates:
+    - asset_key: 231515d571e04cfeb4a5a382238d895e__blue_mug__15620703
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/231515d571e04cfeb4a5a382238d895e__blue_mug__15620703.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/231515d571e04cfeb4a5a382238d895e__blue_mug__15620703.meta.json
+      source_uid: 231515d571e04cfeb4a5a382238d895e
+    - asset_key: 2bb1d7ddbb90462ea9b27631e9376683__blue_mug__0de4d4ed
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/2bb1d7ddbb90462ea9b27631e9376683__blue_mug__0de4d4ed.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/2bb1d7ddbb90462ea9b27631e9376683__blue_mug__0de4d4ed.meta.json
+      source_uid: 2bb1d7ddbb90462ea9b27631e9376683
+    - asset_key: 3b58c51cefc64a10947b1eafd0b4c4e8__blue_mug__200514fa
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/3b58c51cefc64a10947b1eafd0b4c4e8__blue_mug__200514fa.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/3b58c51cefc64a10947b1eafd0b4c4e8__blue_mug__200514fa.meta.json
+      source_uid: 3b58c51cefc64a10947b1eafd0b4c4e8
+    - asset_key: 89d51e0e1f20445c82a05a600252c069__blue_mug__62102e2f
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/89d51e0e1f20445c82a05a600252c069__blue_mug__62102e2f.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/89d51e0e1f20445c82a05a600252c069__blue_mug__62102e2f.meta.json
+      source_uid: 89d51e0e1f20445c82a05a600252c069
+    - asset_key: a9da7b62e1754f9f8078c2bee03bae7a__blue_mug__829c2bcd
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/a9da7b62e1754f9f8078c2bee03bae7a__blue_mug__829c2bcd.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/a9da7b62e1754f9f8078c2bee03bae7a__blue_mug__829c2bcd.meta.json
+      source_uid: a9da7b62e1754f9f8078c2bee03bae7a
+    - asset_key: b7c302e255f24f8e9bba8c4196396f70__blue_mug__f3d632ee
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/b7c302e255f24f8e9bba8c4196396f70__blue_mug__f3d632ee.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/b7c302e255f24f8e9bba8c4196396f70__blue_mug__f3d632ee.meta.json
+      source_uid: b7c302e255f24f8e9bba8c4196396f70
+    - asset_key: bc79ef77e8e84c6590d354f31dc10c2e__blue_mug__264f9b7b
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/bc79ef77e8e84c6590d354f31dc10c2e__blue_mug__264f9b7b.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/bc79ef77e8e84c6590d354f31dc10c2e__blue_mug__264f9b7b.meta.json
+      source_uid: bc79ef77e8e84c6590d354f31dc10c2e
+    - asset_key: dd2f219eed5a401d8c0945a4be8c6d33__blue_mug__ec6271c8
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/dd2f219eed5a401d8c0945a4be8c6d33__blue_mug__ec6271c8.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/dd2f219eed5a401d8c0945a4be8c6d33__blue_mug__ec6271c8.meta.json
+      source_uid: dd2f219eed5a401d8c0945a4be8c6d33
+    - asset_key: ec5b99fafaaa4763af9774e6ace4a854__blue_mug__71677940
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/ec5b99fafaaa4763af9774e6ace4a854__blue_mug__71677940.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/ec5b99fafaaa4763af9774e6ace4a854__blue_mug__71677940.meta.json
+      source_uid: ec5b99fafaaa4763af9774e6ace4a854
+    - asset_key: fdbfecddc16047beb5ec47094b9c03a3__blue_mug__ebd5ad66
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/fdbfecddc16047beb5ec47094b9c03a3__blue_mug__ebd5ad66.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/fdbfecddc16047beb5ec47094b9c03a3__blue_mug__ebd5ad66.meta.json
+      source_uid: fdbfecddc16047beb5ec47094b9c03a3
+  coffee_machine_d57d:
+    semantic_name: coffee_machine
+    candidates:
+    - asset_key: 69f8b899c7b54325b0cc6360dd1e5e65__coffee_machine__b1001c37
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/69f8b899c7b54325b0cc6360dd1e5e65__coffee_machine__b1001c37.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/69f8b899c7b54325b0cc6360dd1e5e65__coffee_machine__b1001c37.meta.json
+      source_uid: 69f8b899c7b54325b0cc6360dd1e5e65
+  cup_shelf_f0d6:
+    semantic_name: cup_shelf
+    candidates:
+    - asset_key: 0bcc8277ba144040bde9e05b27d5c2c5__cup_shelf__de5d9e93
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/0bcc8277ba144040bde9e05b27d5c2c5__cup_shelf__de5d9e93.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/0bcc8277ba144040bde9e05b27d5c2c5__cup_shelf__de5d9e93.meta.json
+      source_uid: 0bcc8277ba144040bde9e05b27d5c2c5
+  milk_carton_9566:
+    semantic_name: milk_carton
+    candidates:
+    - asset_key: 033df547df9c4910a71c12201330a202__milk_carton__89fedb5a
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/033df547df9c4910a71c12201330a202__milk_carton__89fedb5a.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/033df547df9c4910a71c12201330a202__milk_carton__89fedb5a.meta.json
+      source_uid: 033df547df9c4910a71c12201330a202
+    - asset_key: 07b87591f20c477098bccac03328bdca__milk_carton__74b22537
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/07b87591f20c477098bccac03328bdca__milk_carton__74b22537.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/07b87591f20c477098bccac03328bdca__milk_carton__74b22537.meta.json
+      source_uid: 07b87591f20c477098bccac03328bdca
+    - asset_key: 1f53a959921b4c0392eb62deb9bb31e7__milk_carton__64917cf8
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/1f53a959921b4c0392eb62deb9bb31e7__milk_carton__64917cf8.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/1f53a959921b4c0392eb62deb9bb31e7__milk_carton__64917cf8.meta.json
+      source_uid: 1f53a959921b4c0392eb62deb9bb31e7
+    - asset_key: 2634dc907ecd4f939b150a3f1d908d9a__milk_carton__18d7a838
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/2634dc907ecd4f939b150a3f1d908d9a__milk_carton__18d7a838.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/2634dc907ecd4f939b150a3f1d908d9a__milk_carton__18d7a838.meta.json
+      source_uid: 2634dc907ecd4f939b150a3f1d908d9a
+    - asset_key: 3be29b070d7147d1aa39cea6d256874f__milk_carton__01586d56
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/3be29b070d7147d1aa39cea6d256874f__milk_carton__01586d56.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/3be29b070d7147d1aa39cea6d256874f__milk_carton__01586d56.meta.json
+      source_uid: 3be29b070d7147d1aa39cea6d256874f
+    - asset_key: 41589a39a0234cec8fc171e734d8359d__milk_carton__f3925a8f
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/41589a39a0234cec8fc171e734d8359d__milk_carton__f3925a8f.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/41589a39a0234cec8fc171e734d8359d__milk_carton__f3925a8f.meta.json
+      source_uid: 41589a39a0234cec8fc171e734d8359d
+    - asset_key: 5b81b7f478454277ab1b4630362e06b9__milk_carton__25e1dd59
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/5b81b7f478454277ab1b4630362e06b9__milk_carton__25e1dd59.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/5b81b7f478454277ab1b4630362e06b9__milk_carton__25e1dd59.meta.json
+      source_uid: 5b81b7f478454277ab1b4630362e06b9
+    - asset_key: 6302ed4d162e42cd81475d77d730513c__milk_carton__161d7989
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/6302ed4d162e42cd81475d77d730513c__milk_carton__161d7989.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/6302ed4d162e42cd81475d77d730513c__milk_carton__161d7989.meta.json
+      source_uid: 6302ed4d162e42cd81475d77d730513c
+    - asset_key: 70fc9c4fd0754719a0b39c79ed7e1d86__milk_carton__433c6c47
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/70fc9c4fd0754719a0b39c79ed7e1d86__milk_carton__433c6c47.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/70fc9c4fd0754719a0b39c79ed7e1d86__milk_carton__433c6c47.meta.json
+      source_uid: 70fc9c4fd0754719a0b39c79ed7e1d86
+    - asset_key: 8570abffad304f419c112fa3d5fb69dd__milk_carton__8d5d884c
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/8570abffad304f419c112fa3d5fb69dd__milk_carton__8d5d884c.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/8570abffad304f419c112fa3d5fb69dd__milk_carton__8d5d884c.meta.json
+      source_uid: 8570abffad304f419c112fa3d5fb69dd
+    - asset_key: fb9e00da31c44bd4ad5e9c574df0503a__milk_carton__cb16fb17
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/fb9e00da31c44bd4ad5e9c574df0503a__milk_carton__cb16fb17.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/fb9e00da31c44bd4ad5e9c574df0503a__milk_carton__cb16fb17.meta.json
+      source_uid: fb9e00da31c44bd4ad5e9c574df0503a
+    - asset_key: fc0079078ca74c919b803ae4bace6fdc__milk_carton__a68df1f6
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/fc0079078ca74c919b803ae4bace6fdc__milk_carton__a68df1f6.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/fc0079078ca74c919b803ae4bace6fdc__milk_carton__a68df1f6.meta.json
+      source_uid: fc0079078ca74c919b803ae4bace6fdc
+  red_mug_2b1f:
+    semantic_name: red_mug
+    candidates:
+    - asset_key: 01af543e10c8478c9632394e176a3a50__red_mug__b85a82f4
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/01af543e10c8478c9632394e176a3a50__red_mug__b85a82f4.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/01af543e10c8478c9632394e176a3a50__red_mug__b85a82f4.meta.json
+      source_uid: 01af543e10c8478c9632394e176a3a50
+    - asset_key: 0423a2de1d4942e6a2778353994fad42__red_mug__81f214f0
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/0423a2de1d4942e6a2778353994fad42__red_mug__81f214f0.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/0423a2de1d4942e6a2778353994fad42__red_mug__81f214f0.meta.json
+      source_uid: 0423a2de1d4942e6a2778353994fad42
+    - asset_key: 07719477c23b4af99720e4b845266385__red_mug__77dc7dc2
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/07719477c23b4af99720e4b845266385__red_mug__77dc7dc2.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/07719477c23b4af99720e4b845266385__red_mug__77dc7dc2.meta.json
+      source_uid: 07719477c23b4af99720e4b845266385
+    - asset_key: 0c22b12bded14cedb5db00fef8633fc9__red_mug__b6a9025f
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/0c22b12bded14cedb5db00fef8633fc9__red_mug__b6a9025f.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/0c22b12bded14cedb5db00fef8633fc9__red_mug__b6a9025f.meta.json
+      source_uid: 0c22b12bded14cedb5db00fef8633fc9
+    - asset_key: 6047506accc04b75b8388c3d2480fce7__red_mug__771da372
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/6047506accc04b75b8388c3d2480fce7__red_mug__771da372.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/6047506accc04b75b8388c3d2480fce7__red_mug__771da372.meta.json
+      source_uid: 6047506accc04b75b8388c3d2480fce7
+    - asset_key: 77bab8a48cbb4be2821182bb2939bc6c__red_mug__a0611f3d
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/77bab8a48cbb4be2821182bb2939bc6c__red_mug__a0611f3d.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/77bab8a48cbb4be2821182bb2939bc6c__red_mug__a0611f3d.meta.json
+      source_uid: 77bab8a48cbb4be2821182bb2939bc6c
+    - asset_key: 7a6ec9d83fa34d359f1110addbf6c647__red_mug__467657bf
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/7a6ec9d83fa34d359f1110addbf6c647__red_mug__467657bf.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/7a6ec9d83fa34d359f1110addbf6c647__red_mug__467657bf.meta.json
+      source_uid: 7a6ec9d83fa34d359f1110addbf6c647
+    - asset_key: 8b50e457f817453c8e62d93aa016565b__red_mug__df982fbb
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/8b50e457f817453c8e62d93aa016565b__red_mug__df982fbb.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/8b50e457f817453c8e62d93aa016565b__red_mug__df982fbb.meta.json
+      source_uid: 8b50e457f817453c8e62d93aa016565b
+    - asset_key: a4f4c8fbe4b84357a3ff9f0316562149__red_mug__a2cfd43b
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/a4f4c8fbe4b84357a3ff9f0316562149__red_mug__a2cfd43b.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/a4f4c8fbe4b84357a3ff9f0316562149__red_mug__a2cfd43b.meta.json
+      source_uid: a4f4c8fbe4b84357a3ff9f0316562149
+    - asset_key: dbdf661cb4e64eb7af2c6a4f582ef2a9__red_mug__73511add
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/dbdf661cb4e64eb7af2c6a4f582ef2a9__red_mug__73511add.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/dbdf661cb4e64eb7af2c6a4f582ef2a9__red_mug__73511add.meta.json
+      source_uid: dbdf661cb4e64eb7af2c6a4f582ef2a9
+    - asset_key: e0b05c5181ff47318efd85ed3ff9ae7e__red_mug__f7444969
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/e0b05c5181ff47318efd85ed3ff9ae7e__red_mug__f7444969.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/e0b05c5181ff47318efd85ed3ff9ae7e__red_mug__f7444969.meta.json
+      source_uid: e0b05c5181ff47318efd85ed3ff9ae7e
+  sugar_bowl_03fc:
+    semantic_name: sugar_bowl
+    candidates:
+    - asset_key: 5274e35a851840469b14c2d88ce1026d__sugar_bowl__0a99e13e
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/5274e35a851840469b14c2d88ce1026d__sugar_bowl__0a99e13e.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/5274e35a851840469b14c2d88ce1026d__sugar_bowl__0a99e13e.meta.json
+      source_uid: 5274e35a851840469b14c2d88ce1026d
+    - asset_key: 6a866cab22774b88ad939569874dbea4__sugar_bowl__bc1242e1
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/6a866cab22774b88ad939569874dbea4__sugar_bowl__bc1242e1.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/6a866cab22774b88ad939569874dbea4__sugar_bowl__bc1242e1.meta.json
+      source_uid: 6a866cab22774b88ad939569874dbea4
+    - asset_key: 7151005d4fb947739235b0f22de451cb__sugar_bowl__28670d71
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/7151005d4fb947739235b0f22de451cb__sugar_bowl__28670d71.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/7151005d4fb947739235b0f22de451cb__sugar_bowl__28670d71.meta.json
+      source_uid: 7151005d4fb947739235b0f22de451cb
+    - asset_key: 98152e492164485f9c476715c3477565__sugar_bowl__c7190479
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/98152e492164485f9c476715c3477565__sugar_bowl__c7190479.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/98152e492164485f9c476715c3477565__sugar_bowl__c7190479.meta.json
+      source_uid: 98152e492164485f9c476715c3477565
+    - asset_key: dc35ef4a3c82475e8dd2b405a765fda1__sugar_bowl__6c61ace0
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/dc35ef4a3c82475e8dd2b405a765fda1__sugar_bowl__6c61ace0.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/dc35ef4a3c82475e8dd2b405a765fda1__sugar_bowl__6c61ace0.meta.json
+      source_uid: dc35ef4a3c82475e8dd2b405a765fda1
+    - asset_key: f9833d894f8a48b493bf6af0cd85b1c0__sugar_bowl__1e346fbf
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/f9833d894f8a48b493bf6af0cd85b1c0__sugar_bowl__1e346fbf.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/f9833d894f8a48b493bf6af0cd85b1c0__sugar_bowl__1e346fbf.meta.json
+      source_uid: f9833d894f8a48b493bf6af0cd85b1c0
+  tablemat_8714:
+    semantic_name: tablemat
+    candidates:
+    - asset_key: 3f8290ef78ac4e95acdac52758db7aeb__tablemat__d45ce84f
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/3f8290ef78ac4e95acdac52758db7aeb__tablemat__d45ce84f.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/3f8290ef78ac4e95acdac52758db7aeb__tablemat__d45ce84f.meta.json
+      source_uid: 3f8290ef78ac4e95acdac52758db7aeb
+    - asset_key: a01eeed6386e48b7b3e6ada21fb7340a__tablemat__a73ca497
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/a01eeed6386e48b7b3e6ada21fb7340a__tablemat__a73ca497.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/a01eeed6386e48b7b3e6ada21fb7340a__tablemat__a73ca497.meta.json
+      source_uid: a01eeed6386e48b7b3e6ada21fb7340a
+    - asset_key: b9890595b18b42cfb463b842833d60b1__tablemat__4a05a58f
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/b9890595b18b42cfb463b842833d60b1__tablemat__4a05a58f.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/b9890595b18b42cfb463b842833d60b1__tablemat__4a05a58f.meta.json
+      source_uid: b9890595b18b42cfb463b842833d60b1
+    - asset_key: f75b69b4b8964b15b772bc2fd63a8b74__tablemat__5d21ae82
+      registry_usd: constrained_positioning/Preparing_Morning_Coffee/f75b69b4b8964b15b772bc2fd63a8b74__tablemat__5d21ae82.usd
+      registry_meta: constrained_positioning/Preparing_Morning_Coffee/f75b69b4b8964b15b772bc2fd63a8b74__tablemat__5d21ae82.meta.json
+      source_uid: f75b69b4b8964b15b772bc2fd63a8b74

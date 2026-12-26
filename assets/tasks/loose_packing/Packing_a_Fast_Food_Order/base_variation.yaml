@@ -1,0 +1,132 @@
+variation_id: BASE
+enabled: true
+instruction: Pack a burger, a carton of french fries, and a soda cup into the paper
+  bag.
+goal_relation: in
+container_instance_id: takeaway_bag_0074
+set_goal_objects:
+- cheeseburger_841d
+- soda_cup_2766
+set_fail_objects:
+- ketchup_bottle_1_f31b
+- kid_meal_toy_1abe
+set_decor_objects:
+- napkin_dispenser_f542
+- serving_tray_cc75
+pose_overrides:
+  takeaway_bag_0074:
+    selected_asset_id: 9c13fa2bfb204bd29651d025c6b498f0
+    position:
+    - 0.6298463802135008
+    - 0.2816304638800109
+    - 0.01999983958440387
+    rotation:
+    - 0.9999999999999488
+    - -3.200605681846082e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0000000000000002
+    - 1.0000000000000002
+  cheeseburger_841d:
+    selected_asset_id: 08aa1eecd4b94ca795c2124035f693d2
+    position:
+    - 0.38460679267026443
+    - -0.02
+    - 0.019999974870845726
+    rotation:
+    - 0.9999999999999488
+    - -3.2006056818460825e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  soda_cup_2766:
+    selected_asset_id: 42da6e2ac19b40f9b43e155ba23ac5b2
+    position:
+    - 0.682021348215096
+    - -0.13515822104806477
+    - 0.021194205114026237
+    rotation:
+    - 0.9999999999999488
+    - -3.200605681846082e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  ketchup_bottle_1_f31b:
+    selected_asset_id: 463023dd24d14b68b368aecb221425c4
+    position:
+    - 0.48078434347015475
+    - -0.38
+    - 0.007756082658871581
+    rotation:
+    - 0.9999999999999488
+    - -3.200605680180748e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  kid_meal_toy_1abe:
+    selected_asset_id: 2fb8cf2ceebf4ae799bcfa3745e0e9d8
+    position:
+    - 0.51145576206354
+    - -0.17959677576916908
+    - 0.03807893959973494
+    rotation:
+    - 0.9999999999999488
+    - -3.2006056801807475e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  serving_tray_cc75:
+    selected_asset_id: eae79071ca8d48e980ea071c2fa70de1
+    position:
+    - 0.43411944496740984
+    - -0.04
+    - 0.01748170333897907
+    rotation:
+    - 0.9999999999999488
+    - -3.200605680180711e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 0.9999999999999999
+    - 0.9419798709839844
+    - 0.9566884040597031
+  napkin_dispenser_f542:
+    selected_asset_id: 2f93ae57a77e464b9e71cc38eefdbf09
+    position:
+    - 0.6776436015052766
+    - -0.29096346810036183
+    - 0.02000038874432058
+    rotation:
+    - 0.9409997073394001
+    - -3.3530877769098546e-07
+    - -1.0536712167734305e-07
+    - 0.3384073740139832
+    scale:
+    - 1.0000000000000002
+    - 1.0000000000000002
+    - 1.0000000000000002
+notes: Shared anchor layout for invariant objects; variation files supply variation-specific
+  duplicate instances so absent items are never spawned.
+policy_overrides:
+  fail:
+    remove:
+    - subject_id: ketchup_bottle_1_f31b
+      relation: 'on'
+      target_id: takeaway_bag_0074
+    - subject_id: kid_meal_toy_1abe
+      relation: 'on'
+      target_id: takeaway_bag_0074

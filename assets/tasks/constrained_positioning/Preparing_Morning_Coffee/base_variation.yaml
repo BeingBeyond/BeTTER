@@ -1,0 +1,129 @@
+variation_id: BASE
+enabled: true
+instruction: Prepare coffee with red mug
+goal_relation: axis_align_z
+container_instance_id: coffee_machine_d57d
+set_goal_objects:
+- red_mug_2b1f
+set_fail_objects: []
+set_decor_objects:
+- cup_shelf_f0d6
+- sugar_bowl_03fc
+- milk_carton_9566
+- tablemat_8714
+pose_overrides:
+  coffee_machine_d57d:
+    selected_asset_id: 69f8b899c7b54325b0cc6360dd1e5e65
+    position:
+    - 0.6211353043614917
+    - 0.23246616411935486
+    - 0.020000127427315884
+    rotation:
+    - 0.827572049627058
+    - -2.869661759588236e-07
+    - -1.896608219345864e-07
+    - 0.5613595128578048
+    scale:
+    - 0.9999999999999999
+    - 1.0
+    - 0.9999999999999999
+  red_mug_2b1f:
+    selected_asset_id: 0423a2de1d4942e6a2778353994fad42
+    position:
+    - 0.5782453690903545
+    - -0.2121939389328222
+    - 0.07218645630415774
+    rotation:
+    - 0.07257376831866348
+    - -2.8097154839126616e-08
+    - -5.057621943688446e-07
+    - 0.9973630473161579
+    scale:
+    - 1.0000000000000007
+    - 1.0000000000000002
+    - 1.0000000000000002
+  blue_mug_504f:
+    selected_asset_id: a9da7b62e1754f9f8078c2bee03bae7a
+    position:
+    - 0.6779509574403867
+    - -0.2205956947063371
+    - 0.20152240198752716
+    rotation:
+    - 0.03694402695686287
+    - -6.96940545452387e-08
+    - -2.950279412618086e-07
+    - 0.9993173364212785
+    scale:
+    - 1.0000000000000002
+    - 1.0
+    - 1.0
+  cup_shelf_f0d6:
+    selected_asset_id: 0bcc8277ba144040bde9e05b27d5c2c5
+    position:
+    - 0.6576835179596567
+    - -0.2728134864561347
+    - -0.05642954660325434
+    rotation:
+    - 0.2125904740951704
+    - 3.858345846761119e-11
+    - -8.37031595221087e-17
+    - 0.9771413870694408
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0000000000000002
+  sugar_bowl_03fc:
+    selected_asset_id: 5274e35a851840469b14c2d88ce1026d
+    position:
+    - 0.6292550470147779
+    - -0.3514487487414926
+    - 0.20279482695671253
+    rotation:
+    - 0.9999999999999488
+    - -3.2006056818460825e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+  milk_carton_9566:
+    selected_asset_id: 033df547df9c4910a71c12201330a202
+    position:
+    - 0.6631821845995524
+    - 0.013546323509145676
+    - 0.0199999846207308
+    rotation:
+    - 0.9999999999999488
+    - -3.2006056818435113e-07
+    - 0.0
+    - 0.0
+    scale:
+    - 1.0
+    - 1.100187008655331
+    - 1.2522654547743926
+  tablemat_8714:
+    selected_asset_id: 3f8290ef78ac4e95acdac52758db7aeb
+    position:
+    - 0.38915932223692346
+    - -6.786936432021832e-31
+    - 0.006463142624814173
+    rotation:
+    - 0.7071067811865474
+    - 4.0957694703949234e-16
+    - -3.1396378602996887e-17
+    - 0.7071067811865477
+    scale:
+    - 1.0000000000000004
+    - 0.8060795976566105
+    - 0.6349858626269358
+notes: Layout 1 anchor (blue mug on top shelf, red mug on bottom shelf).
+policy_overrides:
+  success:
+    append:
+    - subject_id: red_mug_2b1f
+      relation: in
+      target_id: coffee_machine_d57d
+    - subject_id: red_mug_2b1f
+      relation: vertical_align
+      target_id: coffee_machine_d57d

@@ -2,29 +2,26 @@
 
 This repository includes or references third-party assets and software. Unless
 explicitly stated otherwise, the BeTTER source code in this repository is
-licensed under the repository's main license.
+licensed under the repository's main MIT License.
 
-## RoboLab Franka + Robotiq 2F-85 Asset
+## GenManip Franka + Robotiq 2F-85 Asset
 
-Included file:
+Included files:
 
-- `assets/robots/franka_robotiq/franka_robotiq_2f_85_flattened.usd`
+- `assets/robots/franka_robotiq/robot_mimic_flatten.usd`
+- `assets/robots/franka_robotiq/robot_mimic_camera.usda`
 
 Source:
 
-- RoboLab repository path: `assets/robots/franka_robotiq_2f_85_flattened.usd`
-
-License:
-
-- RoboLab is released under `CC-BY-NC-4.0`.
-- A copy of the RoboLab license is provided at
-  `assets/robots/franka_robotiq/LICENSE.RoboLab-CC-BY-NC-4.0.txt`.
+- Derived from the GenManip Franka + Robotiq 2F-85 robot asset distribution
+  (`GenManip-Robot-FrankaRoboTiq-Assets`), flattened into a self-contained USD
+  with a wrist-mounted `realsense_teleop` camera wrapper layer.
 
 Important note:
 
-- The RoboLab-derived robot asset is not covered by the BeTTER MIT license.
-- The `CC-BY-NC-4.0` terms include non-commercial restrictions. Users should
-  review the third-party license before redistributing or using this asset.
+- This third-party robot USD asset is not covered by the BeTTER MIT License.
+  Users should review the upstream GenManip asset terms before redistributing
+  or using this asset outside research evaluation.
 
 ## Franka / Robotiq Names and Assets
 
@@ -45,7 +42,7 @@ Source:
 Important note:
 
 - The vendored DuoduoCLIP code is included as third-party software and is not
-  covered by the BeTTER MIT license.
+  covered by the BeTTER MIT License.
 - The vendored upstream tree does not include a top-level license file in this
   release snapshot. Users should review the upstream project and any referenced
   model/data licenses before redistributing or using this component.

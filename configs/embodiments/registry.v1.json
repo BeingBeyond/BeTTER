@@ -4,40 +4,44 @@
   "embodiments": [
     {
       "embodiment_id": "franka_robotiq",
-      "display_name": "Franka + Robotiq 2F-85",
+      "display_name": "Franka + Robotiq 2F-85 (GenManip asset with wrist camera)",
       "robot_class": "FrankaRobotiqRobot",
       "asset_root": "../../assets/robots/franka_robotiq",
-      "asset_path": "franka_robotiq_2f_85_flattened.usd",
-      "runtime_asset_path": "franka_robotiq_2f_85_flattened.usd",
+      "asset_path": "robot_mimic_camera.usda",
+      "runtime_asset_path": "robot_mimic_camera.usda",
       "planner_asset_path": "franka_robotiq_planner.urdf",
       "runtime_control": {
-        "controller_profile_id": "robolab_franka_robotiq_high_pd",
-        "disable_robot_gravity": true,
+        "controller_profile_id": "better_franka_robotiq_high_pd",
+        "disable_robot_gravity": false,
         "gripper_action_profile": {
           "joint_names": [
-            "finger_joint"
+            "finger_joint",
+            "right_outer_knuckle_joint"
           ],
           "opened_positions": [
+            0.0,
             0.0
           ],
           "closed_positions": [
-            0.7853981633974483
+            0.8,
+            0.8
           ],
           "close_threshold": 0.5
         }
       },
       "prim_paths": {
-        "robot_root": "/World/franka/panda",
-        "arm_root": "/World/franka/panda",
-        "eef_frame": "/World/franka/panda/Gripper/Robotiq_2F_85/base_link",
-        "eef_base_frame": "/World/franka/panda/Gripper/Robotiq_2F_85/base_link",
-        "gripper_root": "/World/franka/panda/Gripper/Robotiq_2F_85"
+        "robot_root": "/World/franka/arm",
+        "arm_root": "/World/franka/arm",
+        "eef_frame": "/World/franka/arm/Robotiq_2F_85/base_link",
+        "eef_base_frame": "/World/franka/arm/Robotiq_2F_85/base_link",
+        "gripper_root": "/World/franka/arm/Robotiq_2F_85",
+        "wrist_camera": "/World/franka/arm/panda_link7/camera_mount/camera/realsense_teleop"
       },
       "frame_roles": {
         "legacy_eef_frame": {
           "kind": "runtime_prim",
           "prim_path_key": "eef_frame",
-          "semantic": "robolab_robotiq_tool_base_not_task_tcp"
+          "semantic": "robotiq_tool_base_not_task_tcp"
         },
         "tool_base_frame": {
           "kind": "runtime_prim",
@@ -63,19 +67,22 @@
           "panda_joint7"
         ],
         "gripper": [
-          "finger_joint"
+          "finger_joint",
+          "right_outer_knuckle_joint"
         ]
       },
       "transforms": {},
       "compat": {
         "legacy_embodiment_aliases": [
           "robotiq",
-          "robolab_franka_robotiq"
+          "genmanip_robotiq",
+          "franka_robotiq_legacy_asset"
         ],
         "prim_path_aliases": {
           "ee": "eef_frame",
           "end_effector": "eef_frame",
-          "eef_base": "eef_base_frame"
+          "eef_base": "eef_base_frame",
+          "wrist": "wrist_camera"
         }
       }
     }

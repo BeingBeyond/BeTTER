@@ -1,5 +1,9 @@
 # Teleoperation
 
+> **Note (Optional / Reference Utility):** Ready-to-train LeRobot v2.0 `human-50` demonstrations for the 3 core diagnostic tasks are provided on Hugging Face (`Seaman05/BeTTER-assets`). This keyboard teleoperation script is retained as an optional utility if you wish to collect new state-log trajectories.
+>
+> **Teleop Control vs. Policy Action Representation:** During interactive keyboard teleoperation, `RuntimeJacobianJogController` enables virtual joint-target integration by default (`use_virtual_target=True`, `15 Hz` control at `120 Hz` physics) so human operators get smooth, lag-free motion under visual feedback, while recording `commanded_joint_targets` alongside measured robot states at every step. When exporting demonstrations for VLA policy training (as in the released `demos/*.tar`), each step's policy action is converted to a purely **Markovian** EEF-local target-pose delta `FK(commanded_joint_targets) - current_eef_pose`, executed at evaluation time by `NullSpaceIKController` (`tools/eval/ik_controller.py`) without any hidden virtual integrator state.
+
 This directory contains the public task-aware teleoperation entry point for collecting BeTTER human demonstrations with the Franka + Robotiq embodiment.
 
 ## Script

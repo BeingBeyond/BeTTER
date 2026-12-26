@@ -144,13 +144,25 @@ def resolve_variation(task_spec: TaskSpec, variation_id: str) -> ResolvedVariati
     success_predicates = _apply_policy_override(success_defaults, variation_spec.policy_overrides.success)
     fail_predicates = _apply_policy_override(fail_defaults, variation_spec.policy_overrides.fail)
 
-    active_instance_ids = sorted(
-        set(layout_slots.keys())
-        | {container_instance_id}
+    group_active_ids = (
+        {container_instance_id}
         | set(semantic_groups.get("target", ()))
         | set(semantic_groups.get("distractor", ()))
         | set(semantic_groups.get("decor", ()))
     )
+    # Do not resurrect objects from base_variation pose_overrides after a child
+    # variation removes them from all semantic groups (e.g., remove_goal_objects).
+    removed_ids: set[str] = set()
+    for override in variation_spec.group_overrides.values():
+        removed_ids.update(override.remove_members)
+    active_slots = {
+        instance_id: slot
+        for instance_id, slot in layout_slots.items()
+        if instance_id in group_active_ids
+        or (instance_id in variation_spec.layout_slots)
+        or (instance_id not in removed_ids)
+    }
+    active_instance_ids = sorted(set(active_slots.keys()) | group_active_ids)
 
     return ResolvedVariationSpec(
         variation_id=variation_id,
@@ -159,7 +171,7 @@ def resolve_variation(task_spec: TaskSpec, variation_id: str) -> ResolvedVariati
         container_instance_id=container_instance_id,
         goal_relation=goal_relation,
         semantic_groups=semantic_groups,
-        layout_slots=layout_slots,
+        layout_slots=active_slots,
         success_predicates=success_predicates,
         fail_predicates=fail_predicates,
         active_instance_ids=tuple(active_instance_ids),

@@ -1,5 +1,7 @@
 # Variation Editor
 
+> **Note (Optional / Reference Utility):** This Isaac Sim GUI plugin is retained for provenance from early variation authoring. Variations under `assets/tasks/*/*/variations/*.yaml` are plain declarative YAML files and can be edited directly without launching a GUI.
+
 The Variation Editor is the third step in the BeTTER authoring workflow. It edits task variation files after the task structure and asset bindings are ready.
 
 ## What It Is For

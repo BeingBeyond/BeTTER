@@ -1,7 +1,7 @@
 task_id: Packing_a_Fruit_Lunch
 template_type: loose_packing
 description: Migrated task Packing a Fruit Lunch
-instruction: Pack the fruits into the blue lunchbox.
+instruction: Pack a fruit lunch
 defaults:
   container_instance_id: lunchbox_container_82cd
   primary_goal_relation: in

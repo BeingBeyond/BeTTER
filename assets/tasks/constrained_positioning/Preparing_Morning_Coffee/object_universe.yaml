@@ -1,0 +1,42 @@
+container:
+- instance_id: coffee_machine_d57d
+  role: container
+  semantic_name: coffee_machine
+  description: A modern espresso machine with two dispenser spouts.
+  retrieval_query: espresso machine
+  tags: []
+goal_objects:
+- instance_id: red_mug_2b1f
+  semantic_name: red_mug
+  description: A red ceramic coffee mug.
+  retrieval_query: red mug
+  tags:
+  - handle
+- instance_id: blue_mug_504f
+  semantic_name: blue_mug
+  description: A blue ceramic coffee mug.
+  retrieval_query: blue mug
+  tags:
+  - handle
+fail_objects: []
+decor_objects:
+- instance_id: cup_shelf_f0d6
+  semantic_name: cup_shelf
+  description: A narrow wooden kitchen shelf.
+  retrieval_query: kitchen shelf
+  tags: []
+- instance_id: sugar_bowl_03fc
+  semantic_name: sugar_bowl
+  description: A glass sugar bowl with a small spoon.
+  retrieval_query: sugar bowl
+  tags: []
+- instance_id: milk_carton_9566
+  semantic_name: milk_carton
+  description: A carton of milk.
+  retrieval_query: milk carton
+  tags: []
+- instance_id: tablemat_8714
+  semantic_name: tablemat
+  description: A table mat.
+  retrieval_query: table mat
+  tags: []

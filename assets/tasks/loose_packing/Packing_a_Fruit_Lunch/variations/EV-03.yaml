@@ -8,6 +8,9 @@ add_fail_objects:
 remove_fail_objects:
 - juice_box_1_8988
 - yogurt_cup_1_c00d
+add_decor_objects:
+- juice_box_1_8988
+- yogurt_cup_1_c00d
 policy_overrides:
   fail:
     remove:

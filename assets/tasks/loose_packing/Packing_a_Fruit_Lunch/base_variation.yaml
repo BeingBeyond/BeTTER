@@ -132,4 +132,4 @@ policy_overrides:
     - subject_id: yogurt_cup_1_c00d
       relation: 'on'
       target_id: lunchbox_container_82cd
-instruction: Pack the fruits into the blue lunchbox.
+instruction: Pack a fruit lunch

@@ -1,5 +1,7 @@
 # Assets Editor
 
+> **Note (Optional / Reference Utility):** This Isaac Sim GUI plugin is retained for provenance from early asset curation. All canonicalized USD assets for the 3 core diagnostic tasks are pre-packaged in `objects_registry.tar` on Hugging Face, so this editor is not required for reproducing evaluations.
+
 The Assets Editor is the second step in the BeTTER authoring workflow. It binds task object instances to concrete USD assets, lets you inspect and edit candidate assets in Isaac Sim, and writes the selected asset state back into the BeTTER object registry.
 
 ## What It Is For

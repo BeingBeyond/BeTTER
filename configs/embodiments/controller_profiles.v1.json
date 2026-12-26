@@ -2,12 +2,8 @@
   "version": "1.0",
   "profiles": [
     {
-      "profile_id": "robolab_franka_robotiq_high_pd",
-      "source_files": [
-        "RoboLab: robolab/robots/droid.py",
-        "RoboLab: robolab/robots/franka_high_pd.py"
-      ],
-      "description": "RoboLab DROID-style Franka Robotiq profile: high-PD Franka arm plus a single Robotiq finger_joint velocity limit while preserving USD gripper drive gains.",
+      "profile_id": "better_franka_robotiq_high_pd",
+      "description": "BeTTER Franka + Robotiq 2F-85 runtime profile matching the paper demonstrations and evaluations (native robot_mimic.usd arm stiffness and compliant dual-knuckle Robotiq drive).",
       "joint_groups": [
         {
           "name": "panda_shoulder",
@@ -17,7 +13,80 @@
             "panda_joint3",
             "panda_joint4"
           ],
-          "stiffness": 400.0,
+          "stiffness": 60000.0,
+          "damping": 3000.0,
+          "velocity_limit": 2.175,
+          "effort_limit": 5220.0
+        },
+        {
+          "name": "panda_joint5",
+          "joint_names": [
+            "panda_joint5"
+          ],
+          "stiffness": 25000.0,
+          "damping": 3000.0,
+          "velocity_limit": 2.61,
+          "effort_limit": 720.0
+        },
+        {
+          "name": "panda_joint6",
+          "joint_names": [
+            "panda_joint6"
+          ],
+          "stiffness": 15000.0,
+          "damping": 3000.0,
+          "velocity_limit": 2.61,
+          "effort_limit": 720.0
+        },
+        {
+          "name": "panda_joint7",
+          "joint_names": [
+            "panda_joint7"
+          ],
+          "stiffness": 5000.0,
+          "damping": 3000.0,
+          "velocity_limit": 2.61,
+          "effort_limit": 720.0
+        },
+        {
+          "name": "robotiq_active_fingers",
+          "joint_names": [
+            "finger_joint",
+            "right_outer_knuckle_joint"
+          ],
+          "stiffness": 0.5729578,
+          "damping": 0.5729578,
+          "velocity_limit": 2.0,
+          "effort_limit": 20.0
+        },
+        {
+          "name": "robotiq_passive_fingers",
+          "joint_names": [
+            "left_inner_finger_joint",
+            "right_inner_finger_joint",
+            "RevoluteJoint",
+            "RevoluteJoint_0"
+          ],
+          "stiffness": 0.0,
+          "damping": 0.0,
+          "velocity_limit": 2.0,
+          "effort_limit": 0.0
+        }
+      ]
+    },
+    {
+      "profile_id": "better_franka_robotiq_low_effort_gripper",
+      "description": "Softer dual-knuckle gripper gains and lower effort/velocity caps for gentler teleoperation contact.",
+      "joint_groups": [
+        {
+          "name": "panda_shoulder",
+          "joint_names": [
+            "panda_joint1",
+            "panda_joint2",
+            "panda_joint3",
+            "panda_joint4"
+          ],
+          "stiffness": 800.0,
           "damping": 80.0,
           "velocity_limit": 2.175,
           "effort_limit": 87.0
@@ -29,20 +98,34 @@
             "panda_joint6",
             "panda_joint7"
           ],
-          "stiffness": 400.0,
+          "stiffness": 800.0,
           "damping": 80.0,
           "velocity_limit": 2.61,
           "effort_limit": 12.0
         },
         {
-          "name": "robotiq_finger_joint",
+          "name": "robotiq_active_fingers_low_effort",
           "joint_names": [
-            "finger_joint"
+            "finger_joint",
+            "right_outer_knuckle_joint"
           ],
-          "stiffness": null,
-          "damping": null,
-          "velocity_limit": 5.0,
-          "effort_limit": null
+          "stiffness": 1000.0,
+          "damping": 100.0,
+          "velocity_limit": 0.5,
+          "effort_limit": 2.0
+        },
+        {
+          "name": "robotiq_passive_fingers",
+          "joint_names": [
+            "left_inner_finger_joint",
+            "right_inner_finger_joint",
+            "RevoluteJoint",
+            "RevoluteJoint_0"
+          ],
+          "stiffness": 0.0,
+          "damping": 0.0,
+          "velocity_limit": 2.0,
+          "effort_limit": 0.0
         }
       ]
     }

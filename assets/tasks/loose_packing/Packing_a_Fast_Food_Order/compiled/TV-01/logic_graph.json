@@ -1,0 +1,69 @@
+{
+  "task_name": "Packing a Fast Food Order",
+  "variations": {
+    "TV-01": {
+      "nodes": [
+        {
+          "node_id": "cheeseburger",
+          "type": "maintenance",
+          "parents": [],
+          "condition": {
+            "type": "count",
+            "relation": "in",
+            "target_id": "takeaway_bag_0074",
+            "count_operator": "exactly",
+            "count_value": 1,
+            "subject_ids": [
+              "cheeseburger_841d",
+              "cheeseburger_2_11ab"
+            ]
+          },
+          "target_object": [
+            "cheeseburger_841d",
+            "cheeseburger_2_11ab"
+          ]
+        },
+        {
+          "node_id": "french_fries",
+          "type": "maintenance",
+          "parents": [],
+          "condition": {
+            "type": "count",
+            "relation": "in",
+            "target_id": "takeaway_bag_0074",
+            "count_operator": "exactly",
+            "count_value": 1,
+            "subject_ids": [
+              "french_fries_f616",
+              "french_fries_2_29ac"
+            ]
+          },
+          "target_object": [
+            "french_fries_f616",
+            "french_fries_2_29ac"
+          ]
+        },
+        {
+          "node_id": "soda_cup",
+          "type": "maintenance",
+          "parents": [],
+          "condition": {
+            "type": "count",
+            "relation": "in",
+            "target_id": "takeaway_bag_0074",
+            "count_operator": "exactly",
+            "count_value": 1,
+            "subject_ids": [
+              "soda_cup_2766",
+              "soda_cup_2_ed1a"
+            ]
+          },
+          "target_object": [
+            "soda_cup_2766",
+            "soda_cup_2_ed1a"
+          ]
+        }
+      ]
+    }
+  }
+}

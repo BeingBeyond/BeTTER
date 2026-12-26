@@ -1,0 +1,46 @@
+variation_id: EV-04
+extends: BASE
+enabled: true
+instruction: Prepare coffee with blue mug
+set_goal_objects:
+- blue_mug_504f
+policy_overrides:
+  success:
+    append:
+    - subject_id: blue_mug_504f
+      relation: in
+      target_id: coffee_machine_d57d
+    - subject_id: blue_mug_504f
+      relation: vertical_align
+      target_id: coffee_machine_d57d
+pose_overrides:
+  red_mug_2b1f:
+    selected_asset_id: 0423a2de1d4942e6a2778353994fad42
+    position:
+    - 0.669352658339814
+    - -0.21681905879468993
+    - 0.21275986901354618
+    rotation:
+    - 0.07257376831866348
+    - -2.8097154839126616e-08
+    - -5.057621943688446e-07
+    - 0.9973630473161579
+    scale:
+    - 1.0000000000000007
+    - 1.0000000000000002
+    - 1.0000000000000002
+  blue_mug_504f:
+    selected_asset_id: a9da7b62e1754f9f8078c2bee03bae7a
+    position:
+    - 0.5879703143747472
+    - -0.21393347598037
+    - 0.0724067374386598
+    rotation:
+    - 0.03694402695686287
+    - -6.96940545452387e-08
+    - -2.950279412618086e-07
+    - 0.9993173364212785
+    scale:
+    - 1.0000000000000002
+    - 1.0
+    - 1.0

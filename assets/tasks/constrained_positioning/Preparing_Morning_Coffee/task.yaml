@@ -1,0 +1,28 @@
+task_id: Preparing_Morning_Coffee
+template_type: constrained_positioning
+description: Diagnostic spatial-semantic mug selection and coffee machine alignment
+  task (Paper Section 4.1, Finding 1).
+instruction: Prepare coffee with red mug
+defaults:
+  container_instance_id: coffee_machine_d57d
+  primary_goal_relation: axis_align_z
+  allowed_goal_relations:
+  - axis_align_z
+  - in
+  - vertical_align
+  fail_policy:
+    distractor_relation_to_container_is_fail: true
+    fail_on_relations:
+    - in
+    - 'on'
+variation_registry:
+  train:
+  - TV-01
+  - TV-02
+  - TV-03
+  - TV-04
+  eval:
+  - EV-01
+  - EV-02
+  - EV-03
+  - EV-04

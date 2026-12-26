@@ -1,7 +1,8 @@
 # Rendering Tools
 
 `render_episode.py` renders either a static resolved episode or a recorded state log
-recorded by `tools/teleop/franka_robotiq_task_teleop.py`.
+produced by `tools/eval/evaluate_policy.py --save-rollouts` or
+`tools/teleop/franka_robotiq_task_teleop.py`.
 
 Run the commands below from the repository root with the Python environment
 where `isaacsim` is installed.
@@ -66,7 +67,7 @@ python tools/render/render_episode.py \
 ```
 
 `--cameras all` currently expands to `front_camera`, `left_shoulder_camera`,
-and `right_shoulder_camera`. The wrist/Realsense view is intentionally not in
+and `right_shoulder_camera`. The wrist camera view is intentionally not in
 the default set because its mount prim depends on the robot USD.
 
 Use `--no-background` to render against a local simple ground plane instead of

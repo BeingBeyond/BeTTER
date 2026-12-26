@@ -67,6 +67,8 @@ class ConditionKernel:
         node_type = node.get("type")
         if node_type == "node":
             value = evaluate_node_condition(ctx, node)
+        elif node_type == "count":
+            value = self._eval_count(ctx, node)
         elif node_type == "edge" or "relation" in node:
             value = evaluate_edge_condition(ctx, node)
         else:
@@ -74,6 +76,40 @@ class ConditionKernel:
 
         trace.append(EvalTraceEntry(kind="atomic", expression=node, value=bool(value)))
         return bool(value)
+
+    def _eval_count(self, ctx: ConditionContext, node: dict[str, Any]) -> bool:
+        subject_ids = node.get("subject_ids")
+        if not isinstance(subject_ids, list):
+            raise ValueError(f"Count condition requires list field 'subject_ids': {node}")
+        relation = node.get("relation")
+        target_id = node.get("target_id") or node.get("object")
+        operator = str(node.get("count_operator", "exactly"))
+        count_value = int(node.get("count_value", 1))
+        if relation is None or target_id is None:
+            raise ValueError(f"Count condition requires 'relation' and 'target_id': {node}")
+
+        satisfied = 0
+        for subject_id in subject_ids:
+            if str(subject_id) not in ctx.objects:
+                continue
+            if evaluate_edge_condition(
+                ctx,
+                {
+                    "type": "edge",
+                    "subject_id": str(subject_id),
+                    "relation": str(relation),
+                    "target_id": str(target_id),
+                },
+            ):
+                satisfied += 1
+
+        if operator in {"exactly", "eq", "=="}:
+            return satisfied == count_value
+        if operator in {"at_least", "gte", ">="}:
+            return satisfied >= count_value
+        if operator in {"at_most", "lte", "<="}:
+            return satisfied <= count_value
+        raise ValueError(f"Unsupported count_operator '{operator}'")
 
     def _eval_and(self, ctx: ConditionContext, nodes: list[dict[str, Any]], trace: List[EvalTraceEntry]) -> bool:
         if len(nodes) == 0:

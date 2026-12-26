@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+import json
+from pathlib import Path
 from typing import Any, Callable, Mapping
 
 from src.task.conditions import ConditionContext, ConditionKernel
@@ -62,12 +64,32 @@ def predicate_to_condition_dict(predicate: PredicateSpec) -> dict[str, str]:
     }
 
 
-def build_episode_condition_expressions(episode: ResolvedEpisodeSpec) -> EpisodeConditionExpressions:
-    goal_expression: dict[str, object] | None = {
+def build_episode_condition_expressions(
+    episode: ResolvedEpisodeSpec,
+    *,
+    task_dir: str | Path | None = None,
+) -> EpisodeConditionExpressions:
+    if task_dir is not None:
+        compiled_dir = Path(task_dir) / "compiled" / episode.variation_id
+        success_path = compiled_dir / "success.json"
+        fail_path = compiled_dir / "fail.json"
+        if success_path.exists():
+            goal_expression = json.loads(success_path.read_text(encoding="utf-8"))
+            fail_expression: dict[str, object] | None = None
+            if fail_path.exists():
+                loaded_fail = json.loads(fail_path.read_text(encoding="utf-8"))
+                if loaded_fail.get("conditions"):
+                    fail_expression = loaded_fail
+            return EpisodeConditionExpressions(
+                goal_expression=goal_expression,
+                fail_expression=fail_expression,
+            )
+
+    goal_expression = {
         "op": "and",
         "conditions": [predicate_to_condition_dict(predicate) for predicate in episode.success_predicates],
     }
-    fail_expression: dict[str, object] | None = None
+    fail_expression = None
     if episode.fail_predicates:
         fail_expression = {
             "op": "or",
@@ -82,9 +104,10 @@ def build_episode_condition_expressions(episode: ResolvedEpisodeSpec) -> Episode
 def build_episode_condition_evaluator(
     episode: ResolvedEpisodeSpec,
     *,
+    task_dir: str | Path | None = None,
     config: TaskEvaluatorConfig | Mapping[str, Any] | None = None,
 ) -> TaskEvaluator:
-    expressions = build_episode_condition_expressions(episode)
+    expressions = build_episode_condition_expressions(episode, task_dir=task_dir)
     if config is None or isinstance(config, TaskEvaluatorConfig):
         evaluator_config = config
     else:

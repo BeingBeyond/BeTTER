@@ -1,0 +1,260 @@
+task_id: Packing_a_Fast_Food_Order
+template_type: loose_packing
+bindings:
+  cheeseburger_2_11ab:
+    semantic_name: cheeseburger_2
+    candidates:
+    - asset_key: 08aa1eecd4b94ca795c2124035f693d2__cheeseburger_2__3bdb7cb7
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/08aa1eecd4b94ca795c2124035f693d2__cheeseburger_2__3bdb7cb7.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/08aa1eecd4b94ca795c2124035f693d2__cheeseburger_2__3bdb7cb7.meta.json
+      source_uid: 08aa1eecd4b94ca795c2124035f693d2
+    - asset_key: 50665c944e4e4979b9df5582b393a2b2__cheeseburger_2__e2b7469e
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/50665c944e4e4979b9df5582b393a2b2__cheeseburger_2__e2b7469e.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/50665c944e4e4979b9df5582b393a2b2__cheeseburger_2__e2b7469e.meta.json
+      source_uid: 50665c944e4e4979b9df5582b393a2b2
+    - asset_key: c4a301dcf371442ebd73f2acab48864e__cheeseburger_2__537b60df
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/c4a301dcf371442ebd73f2acab48864e__cheeseburger_2__537b60df.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/c4a301dcf371442ebd73f2acab48864e__cheeseburger_2__537b60df.meta.json
+      source_uid: c4a301dcf371442ebd73f2acab48864e
+    - asset_key: e088b666103b4f31a636f6ff7a3c55ca__cheeseburger_2__f2086be4
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/e088b666103b4f31a636f6ff7a3c55ca__cheeseburger_2__f2086be4.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/e088b666103b4f31a636f6ff7a3c55ca__cheeseburger_2__f2086be4.meta.json
+      source_uid: e088b666103b4f31a636f6ff7a3c55ca
+  cheeseburger_841d:
+    semantic_name: cheeseburger
+    candidates:
+    - asset_key: 08aa1eecd4b94ca795c2124035f693d2__cheeseburger__1b97580b
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/08aa1eecd4b94ca795c2124035f693d2__cheeseburger__1b97580b.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/08aa1eecd4b94ca795c2124035f693d2__cheeseburger__1b97580b.meta.json
+      source_uid: 08aa1eecd4b94ca795c2124035f693d2
+    - asset_key: 50665c944e4e4979b9df5582b393a2b2__cheeseburger__aefa4f29
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/50665c944e4e4979b9df5582b393a2b2__cheeseburger__aefa4f29.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/50665c944e4e4979b9df5582b393a2b2__cheeseburger__aefa4f29.meta.json
+      source_uid: 50665c944e4e4979b9df5582b393a2b2
+    - asset_key: c4a301dcf371442ebd73f2acab48864e__cheeseburger__d121ec59
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/c4a301dcf371442ebd73f2acab48864e__cheeseburger__d121ec59.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/c4a301dcf371442ebd73f2acab48864e__cheeseburger__d121ec59.meta.json
+      source_uid: c4a301dcf371442ebd73f2acab48864e
+    - asset_key: e088b666103b4f31a636f6ff7a3c55ca__cheeseburger__85024518
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/e088b666103b4f31a636f6ff7a3c55ca__cheeseburger__85024518.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/e088b666103b4f31a636f6ff7a3c55ca__cheeseburger__85024518.meta.json
+      source_uid: e088b666103b4f31a636f6ff7a3c55ca
+  french_fries_2_29ac:
+    semantic_name: french_fries_2
+    candidates:
+    - asset_key: 06fd1555bb614f339caf0ac2b4782453__french_fries_2__639ce399
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/06fd1555bb614f339caf0ac2b4782453__french_fries_2__639ce399.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/06fd1555bb614f339caf0ac2b4782453__french_fries_2__639ce399.meta.json
+      source_uid: 06fd1555bb614f339caf0ac2b4782453
+    - asset_key: 0ae44b80765143d29125127438f7f8a5__french_fries_2__22f1dd84
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/0ae44b80765143d29125127438f7f8a5__french_fries_2__22f1dd84.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/0ae44b80765143d29125127438f7f8a5__french_fries_2__22f1dd84.meta.json
+      source_uid: 0ae44b80765143d29125127438f7f8a5
+    - asset_key: 71fe48fbcff24247abec40d9f78b63ee__french_fries_2__615848a0
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/71fe48fbcff24247abec40d9f78b63ee__french_fries_2__615848a0.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/71fe48fbcff24247abec40d9f78b63ee__french_fries_2__615848a0.meta.json
+      source_uid: 71fe48fbcff24247abec40d9f78b63ee
+    - asset_key: 8d88269291894228b0eeba3149f8369b__french_fries_2__93694594
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/8d88269291894228b0eeba3149f8369b__french_fries_2__93694594.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/8d88269291894228b0eeba3149f8369b__french_fries_2__93694594.meta.json
+      source_uid: 8d88269291894228b0eeba3149f8369b
+    - asset_key: ed31ca1893f544b2a966adc0cfaac9e6__french_fries_2__7bf65a66
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/ed31ca1893f544b2a966adc0cfaac9e6__french_fries_2__7bf65a66.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/ed31ca1893f544b2a966adc0cfaac9e6__french_fries_2__7bf65a66.meta.json
+      source_uid: ed31ca1893f544b2a966adc0cfaac9e6
+  french_fries_f616:
+    semantic_name: french_fries
+    candidates:
+    - asset_key: 06fd1555bb614f339caf0ac2b4782453__french_fries__1b435feb
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/06fd1555bb614f339caf0ac2b4782453__french_fries__1b435feb.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/06fd1555bb614f339caf0ac2b4782453__french_fries__1b435feb.meta.json
+      source_uid: 06fd1555bb614f339caf0ac2b4782453
+    - asset_key: 0ae44b80765143d29125127438f7f8a5__french_fries__645f6199
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/0ae44b80765143d29125127438f7f8a5__french_fries__645f6199.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/0ae44b80765143d29125127438f7f8a5__french_fries__645f6199.meta.json
+      source_uid: 0ae44b80765143d29125127438f7f8a5
+    - asset_key: 71fe48fbcff24247abec40d9f78b63ee__french_fries__6c3ef1cf
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/71fe48fbcff24247abec40d9f78b63ee__french_fries__6c3ef1cf.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/71fe48fbcff24247abec40d9f78b63ee__french_fries__6c3ef1cf.meta.json
+      source_uid: 71fe48fbcff24247abec40d9f78b63ee
+    - asset_key: 8d88269291894228b0eeba3149f8369b__french_fries__a5f7f108
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/8d88269291894228b0eeba3149f8369b__french_fries__a5f7f108.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/8d88269291894228b0eeba3149f8369b__french_fries__a5f7f108.meta.json
+      source_uid: 8d88269291894228b0eeba3149f8369b
+    - asset_key: ed31ca1893f544b2a966adc0cfaac9e6__french_fries__11af7af7
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/ed31ca1893f544b2a966adc0cfaac9e6__french_fries__11af7af7.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/ed31ca1893f544b2a966adc0cfaac9e6__french_fries__11af7af7.meta.json
+      source_uid: ed31ca1893f544b2a966adc0cfaac9e6
+  ketchup_bottle_1_f31b:
+    semantic_name: ketchup_bottle_1
+    candidates:
+    - asset_key: 463023dd24d14b68b368aecb221425c4__ketchup_bottle_1__90b0b6fe
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/463023dd24d14b68b368aecb221425c4__ketchup_bottle_1__90b0b6fe.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/463023dd24d14b68b368aecb221425c4__ketchup_bottle_1__90b0b6fe.meta.json
+      source_uid: 463023dd24d14b68b368aecb221425c4
+    - asset_key: 4e05b99389e44f71b22e284c05d380d5__ketchup_bottle_1__3bc938ec
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/4e05b99389e44f71b22e284c05d380d5__ketchup_bottle_1__3bc938ec.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/4e05b99389e44f71b22e284c05d380d5__ketchup_bottle_1__3bc938ec.meta.json
+      source_uid: 4e05b99389e44f71b22e284c05d380d5
+    - asset_key: bb7f9ec1585844a1a19c89e4e6c127eb__ketchup_bottle_1__7b510973
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/bb7f9ec1585844a1a19c89e4e6c127eb__ketchup_bottle_1__7b510973.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/bb7f9ec1585844a1a19c89e4e6c127eb__ketchup_bottle_1__7b510973.meta.json
+      source_uid: bb7f9ec1585844a1a19c89e4e6c127eb
+    - asset_key: d78ccbe406f744b881aa2c339fbd27ef__ketchup_bottle_1__680cb015
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/d78ccbe406f744b881aa2c339fbd27ef__ketchup_bottle_1__680cb015.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/d78ccbe406f744b881aa2c339fbd27ef__ketchup_bottle_1__680cb015.meta.json
+      source_uid: d78ccbe406f744b881aa2c339fbd27ef
+    - asset_key: dc44b8b97ab2470897861b1eb258584e__ketchup_bottle_1__448e6382
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/dc44b8b97ab2470897861b1eb258584e__ketchup_bottle_1__448e6382.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/dc44b8b97ab2470897861b1eb258584e__ketchup_bottle_1__448e6382.meta.json
+      source_uid: dc44b8b97ab2470897861b1eb258584e
+    - asset_key: f96a4fb0b5f44219afe401c72ac4d6dd__ketchup_bottle_1__b6d30ee6
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/f96a4fb0b5f44219afe401c72ac4d6dd__ketchup_bottle_1__b6d30ee6.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/f96a4fb0b5f44219afe401c72ac4d6dd__ketchup_bottle_1__b6d30ee6.meta.json
+      source_uid: f96a4fb0b5f44219afe401c72ac4d6dd
+  kid_meal_toy_1abe:
+    semantic_name: kid_meal_toy
+    candidates:
+    - asset_key: 2fb8cf2ceebf4ae799bcfa3745e0e9d8__kid_meal_toy__680eaab0
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/2fb8cf2ceebf4ae799bcfa3745e0e9d8__kid_meal_toy__680eaab0.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/2fb8cf2ceebf4ae799bcfa3745e0e9d8__kid_meal_toy__680eaab0.meta.json
+      source_uid: 2fb8cf2ceebf4ae799bcfa3745e0e9d8
+    - asset_key: 50dba05c6ddd4cbd941e6e8e4412954a__kid_meal_toy__95149bd3
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/50dba05c6ddd4cbd941e6e8e4412954a__kid_meal_toy__95149bd3.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/50dba05c6ddd4cbd941e6e8e4412954a__kid_meal_toy__95149bd3.meta.json
+      source_uid: 50dba05c6ddd4cbd941e6e8e4412954a
+  napkin_dispenser_f542:
+    semantic_name: napkin_dispenser
+    candidates:
+    - asset_key: 2f93ae57a77e464b9e71cc38eefdbf09__napkin_dispenser__f0d69bef
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/2f93ae57a77e464b9e71cc38eefdbf09__napkin_dispenser__f0d69bef.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/2f93ae57a77e464b9e71cc38eefdbf09__napkin_dispenser__f0d69bef.meta.json
+      source_uid: 2f93ae57a77e464b9e71cc38eefdbf09
+    - asset_key: 4684b350ae9946fa8099e127e0f2994e__napkin_dispenser__170d3389
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/4684b350ae9946fa8099e127e0f2994e__napkin_dispenser__170d3389.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/4684b350ae9946fa8099e127e0f2994e__napkin_dispenser__170d3389.meta.json
+      source_uid: 4684b350ae9946fa8099e127e0f2994e
+    - asset_key: 7aae8c20603f4f26ba0b14c24af78e31__napkin_dispenser__99aae1c9
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/7aae8c20603f4f26ba0b14c24af78e31__napkin_dispenser__99aae1c9.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/7aae8c20603f4f26ba0b14c24af78e31__napkin_dispenser__99aae1c9.meta.json
+      source_uid: 7aae8c20603f4f26ba0b14c24af78e31
+    - asset_key: 8eda72f64e6e4443af4fdbeed07cad29__napkin_dispenser__4985cea4
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/8eda72f64e6e4443af4fdbeed07cad29__napkin_dispenser__4985cea4.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/8eda72f64e6e4443af4fdbeed07cad29__napkin_dispenser__4985cea4.meta.json
+      source_uid: 8eda72f64e6e4443af4fdbeed07cad29
+    - asset_key: a5f9fc8017484fbdbf2a6968288fb671__napkin_dispenser__0541514a
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/a5f9fc8017484fbdbf2a6968288fb671__napkin_dispenser__0541514a.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/a5f9fc8017484fbdbf2a6968288fb671__napkin_dispenser__0541514a.meta.json
+      source_uid: a5f9fc8017484fbdbf2a6968288fb671
+  serving_tray_cc75:
+    semantic_name: serving_tray
+    candidates:
+    - asset_key: 01cace88a48c42438dbd8d1a6f23a55a__serving_tray__b5736df9
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/01cace88a48c42438dbd8d1a6f23a55a__serving_tray__b5736df9.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/01cace88a48c42438dbd8d1a6f23a55a__serving_tray__b5736df9.meta.json
+      source_uid: 01cace88a48c42438dbd8d1a6f23a55a
+    - asset_key: 03c8415dde9f407c9caacfa11bd9442c__serving_tray__aa4cd814
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/03c8415dde9f407c9caacfa11bd9442c__serving_tray__aa4cd814.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/03c8415dde9f407c9caacfa11bd9442c__serving_tray__aa4cd814.meta.json
+      source_uid: 03c8415dde9f407c9caacfa11bd9442c
+    - asset_key: 3b2d373d5f5447f785f95c5ef0d9ead1__serving_tray__569c49e4
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/3b2d373d5f5447f785f95c5ef0d9ead1__serving_tray__569c49e4.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/3b2d373d5f5447f785f95c5ef0d9ead1__serving_tray__569c49e4.meta.json
+      source_uid: 3b2d373d5f5447f785f95c5ef0d9ead1
+    - asset_key: 6551259392dc4ee19c6064d9b51d936a__serving_tray__b993d275
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/6551259392dc4ee19c6064d9b51d936a__serving_tray__b993d275.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/6551259392dc4ee19c6064d9b51d936a__serving_tray__b993d275.meta.json
+      source_uid: 6551259392dc4ee19c6064d9b51d936a
+    - asset_key: baf3242c524f4e4483d7f6df5f0d9848__serving_tray__5b536a7a
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/baf3242c524f4e4483d7f6df5f0d9848__serving_tray__5b536a7a.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/baf3242c524f4e4483d7f6df5f0d9848__serving_tray__5b536a7a.meta.json
+      source_uid: baf3242c524f4e4483d7f6df5f0d9848
+    - asset_key: eae79071ca8d48e980ea071c2fa70de1__serving_tray__cb4fb952
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/eae79071ca8d48e980ea071c2fa70de1__serving_tray__cb4fb952.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/eae79071ca8d48e980ea071c2fa70de1__serving_tray__cb4fb952.meta.json
+      source_uid: eae79071ca8d48e980ea071c2fa70de1
+  soda_cup_2766:
+    semantic_name: soda_cup
+    candidates:
+    - asset_key: 42da6e2ac19b40f9b43e155ba23ac5b2__soda_cup__921e8972
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/42da6e2ac19b40f9b43e155ba23ac5b2__soda_cup__921e8972.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/42da6e2ac19b40f9b43e155ba23ac5b2__soda_cup__921e8972.meta.json
+      source_uid: 42da6e2ac19b40f9b43e155ba23ac5b2
+    - asset_key: 592f570cdc0d4385a1a65719e1df976e__soda_cup__4f97d009
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/592f570cdc0d4385a1a65719e1df976e__soda_cup__4f97d009.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/592f570cdc0d4385a1a65719e1df976e__soda_cup__4f97d009.meta.json
+      source_uid: 592f570cdc0d4385a1a65719e1df976e
+    - asset_key: 8371564f9f77401b8be3042526115748__soda_cup__12d6dfd4
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/8371564f9f77401b8be3042526115748__soda_cup__12d6dfd4.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/8371564f9f77401b8be3042526115748__soda_cup__12d6dfd4.meta.json
+      source_uid: 8371564f9f77401b8be3042526115748
+    - asset_key: 89bada2350d04d5d8005a5c0bbde6ca8__soda_cup__59daccf8
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/89bada2350d04d5d8005a5c0bbde6ca8__soda_cup__59daccf8.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/89bada2350d04d5d8005a5c0bbde6ca8__soda_cup__59daccf8.meta.json
+      source_uid: 89bada2350d04d5d8005a5c0bbde6ca8
+    - asset_key: 9ab49b153b764b479921f8af1492b16c__soda_cup__9a8bb188
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/9ab49b153b764b479921f8af1492b16c__soda_cup__9a8bb188.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/9ab49b153b764b479921f8af1492b16c__soda_cup__9a8bb188.meta.json
+      source_uid: 9ab49b153b764b479921f8af1492b16c
+    - asset_key: c1b4b95dd16546ffa7a12ca27f8f2e34__soda_cup__7066889c
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/c1b4b95dd16546ffa7a12ca27f8f2e34__soda_cup__7066889c.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/c1b4b95dd16546ffa7a12ca27f8f2e34__soda_cup__7066889c.meta.json
+      source_uid: c1b4b95dd16546ffa7a12ca27f8f2e34
+    - asset_key: e2d8e10342b54d47a6f13c9aa10fddcc__soda_cup__bebfc007
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/e2d8e10342b54d47a6f13c9aa10fddcc__soda_cup__bebfc007.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/e2d8e10342b54d47a6f13c9aa10fddcc__soda_cup__bebfc007.meta.json
+      source_uid: e2d8e10342b54d47a6f13c9aa10fddcc
+    - asset_key: e80103292d164dd7b483ce4049640467__soda_cup__b9a68769
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/e80103292d164dd7b483ce4049640467__soda_cup__b9a68769.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/e80103292d164dd7b483ce4049640467__soda_cup__b9a68769.meta.json
+      source_uid: e80103292d164dd7b483ce4049640467
+    - asset_key: ea2b8a0728c34c05a9fa60456bf482f3__soda_cup__894560cf
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/ea2b8a0728c34c05a9fa60456bf482f3__soda_cup__894560cf.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/ea2b8a0728c34c05a9fa60456bf482f3__soda_cup__894560cf.meta.json
+      source_uid: ea2b8a0728c34c05a9fa60456bf482f3
+  soda_cup_2_ed1a:
+    semantic_name: soda_cup_2
+    candidates:
+    - asset_key: 42da6e2ac19b40f9b43e155ba23ac5b2__soda_cup_2__5b38f7bb
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/42da6e2ac19b40f9b43e155ba23ac5b2__soda_cup_2__5b38f7bb.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/42da6e2ac19b40f9b43e155ba23ac5b2__soda_cup_2__5b38f7bb.meta.json
+      source_uid: 42da6e2ac19b40f9b43e155ba23ac5b2
+    - asset_key: 592f570cdc0d4385a1a65719e1df976e__soda_cup_2__9c4e2ba2
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/592f570cdc0d4385a1a65719e1df976e__soda_cup_2__9c4e2ba2.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/592f570cdc0d4385a1a65719e1df976e__soda_cup_2__9c4e2ba2.meta.json
+      source_uid: 592f570cdc0d4385a1a65719e1df976e
+    - asset_key: 8371564f9f77401b8be3042526115748__soda_cup_2__5543f298
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/8371564f9f77401b8be3042526115748__soda_cup_2__5543f298.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/8371564f9f77401b8be3042526115748__soda_cup_2__5543f298.meta.json
+      source_uid: 8371564f9f77401b8be3042526115748
+    - asset_key: 89bada2350d04d5d8005a5c0bbde6ca8__soda_cup_2__0ab5c9dc
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/89bada2350d04d5d8005a5c0bbde6ca8__soda_cup_2__0ab5c9dc.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/89bada2350d04d5d8005a5c0bbde6ca8__soda_cup_2__0ab5c9dc.meta.json
+      source_uid: 89bada2350d04d5d8005a5c0bbde6ca8
+    - asset_key: 9ab49b153b764b479921f8af1492b16c__soda_cup_2__450cf14c
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/9ab49b153b764b479921f8af1492b16c__soda_cup_2__450cf14c.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/9ab49b153b764b479921f8af1492b16c__soda_cup_2__450cf14c.meta.json
+      source_uid: 9ab49b153b764b479921f8af1492b16c
+    - asset_key: c1b4b95dd16546ffa7a12ca27f8f2e34__soda_cup_2__dada7be2
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/c1b4b95dd16546ffa7a12ca27f8f2e34__soda_cup_2__dada7be2.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/c1b4b95dd16546ffa7a12ca27f8f2e34__soda_cup_2__dada7be2.meta.json
+      source_uid: c1b4b95dd16546ffa7a12ca27f8f2e34
+    - asset_key: e2d8e10342b54d47a6f13c9aa10fddcc__soda_cup_2__0b3600cf
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/e2d8e10342b54d47a6f13c9aa10fddcc__soda_cup_2__0b3600cf.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/e2d8e10342b54d47a6f13c9aa10fddcc__soda_cup_2__0b3600cf.meta.json
+      source_uid: e2d8e10342b54d47a6f13c9aa10fddcc
+    - asset_key: e80103292d164dd7b483ce4049640467__soda_cup_2__724d7efb
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/e80103292d164dd7b483ce4049640467__soda_cup_2__724d7efb.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/e80103292d164dd7b483ce4049640467__soda_cup_2__724d7efb.meta.json
+      source_uid: e80103292d164dd7b483ce4049640467
+    - asset_key: ea2b8a0728c34c05a9fa60456bf482f3__soda_cup_2__ad11bb25
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/ea2b8a0728c34c05a9fa60456bf482f3__soda_cup_2__ad11bb25.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/ea2b8a0728c34c05a9fa60456bf482f3__soda_cup_2__ad11bb25.meta.json
+      source_uid: ea2b8a0728c34c05a9fa60456bf482f3
+  takeaway_bag_0074:
+    semantic_name: takeaway_bag
+    candidates:
+    - asset_key: 9c13fa2bfb204bd29651d025c6b498f0__takeaway_bag__cf06246f
+      registry_usd: loose_packing/Packing_a_Fast_Food_Order/9c13fa2bfb204bd29651d025c6b498f0__takeaway_bag__cf06246f.usd
+      registry_meta: loose_packing/Packing_a_Fast_Food_Order/9c13fa2bfb204bd29651d025c6b498f0__takeaway_bag__cf06246f.meta.json
+      source_uid: 9c13fa2bfb204bd29651d025c6b498f0

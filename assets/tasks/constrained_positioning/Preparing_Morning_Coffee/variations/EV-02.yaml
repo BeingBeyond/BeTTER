@@ -1,0 +1,13 @@
+variation_id: EV-02
+extends: BASE
+enabled: true
+instruction: Prepare coffee with bottom mug
+policy_overrides:
+  success:
+    append:
+    - subject_id: red_mug_2b1f
+      relation: in
+      target_id: coffee_machine_d57d
+    - subject_id: red_mug_2b1f
+      relation: vertical_align
+      target_id: coffee_machine_d57d

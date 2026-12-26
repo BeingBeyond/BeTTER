@@ -1,5 +1,7 @@
 # Task Editor
 
+> **Note (Optional / Reference Utility):** This Isaac Sim GUI plugin is retained for provenance from early dataset construction. You do not need to launch the GUI editor to evaluate policies or edit tasks—all task definitions under `assets/tasks/` are plain declarative YAML files.
+
 The Task Editor is the first step in the BeTTER authoring workflow. It is used to create and refine task definitions before asset instantiation and variation construction.
 
 ## What it is for

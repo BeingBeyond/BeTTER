@@ -75,7 +75,7 @@ class IsaacSimPhysicsAdapter:
 
     def preprocess(self, req: PhysicsPreprocessInput) -> PreparedAsset:
         prepared_usd_path = req.output_dir / f"{req.uid}.usd"
-        temp_usd_dir = req.temp_usd_dir if req.temp_usd_dir is not None else Path("/share/tmp")
+        temp_usd_dir = req.temp_usd_dir if req.temp_usd_dir is not None else Path("/tmp/better_curation")
 
         from .isaac_pipeline import preprocess_asset
 

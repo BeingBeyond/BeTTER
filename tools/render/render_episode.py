@@ -39,7 +39,7 @@ CAMERA_PRESETS: dict[str, dict[str, Any]] = {
         "resolution": (448, 448),
         "position": (1.6, 0.0, 0.9),
         "orientation_wxyz": (0.627211, 0.326506, 0.326506, 0.627211),
-        "focal_length": 24.0,
+        "focal_length": 35.0,
         "horizontal_aperture": 20.955,
         "vertical_aperture": 20.955,
         "clipping_range": (0.01, 10000.0),
@@ -49,7 +49,7 @@ CAMERA_PRESETS: dict[str, dict[str, Any]] = {
         "resolution": (448, 448),
         "position": (-0.3, 0.9, 0.9),
         "orientation_wxyz": (0.339444, 0.176704, -0.426600, -0.819491),
-        "focal_length": 24.0,
+        "focal_length": 35.0,
         "horizontal_aperture": 20.955,
         "vertical_aperture": 20.955,
         "clipping_range": (0.01, 10000.0),
@@ -59,11 +59,21 @@ CAMERA_PRESETS: dict[str, dict[str, Any]] = {
         "resolution": (448, 448),
         "position": (-0.3, -0.9, 0.9),
         "orientation_wxyz": (0.819491, 0.426600, -0.176704, -0.339444),
-        "focal_length": 24.0,
+        "focal_length": 35.0,
         "horizontal_aperture": 20.955,
         "vertical_aperture": 20.955,
         "clipping_range": (0.01, 10000.0),
     },
+}
+WRIST_CAMERA_PRESET: dict[str, Any] = {
+    "relative_prim_path": "arm/panda_link7/camera_mount/camera/realsense_teleop",
+    "resolution": (448, 448),
+    "local_position": (0.0, 0.05, 0.08),
+    "local_orientation_wxyz": (0.0, 0.0, 1.0, 0.0),
+    "focal_length": 4.5,
+    "horizontal_aperture": 15.2908,
+    "vertical_aperture": 15.2908,
+    "clipping_range": (0.01, 10000.0),
 }
 
 

@@ -1,0 +1,17 @@
+{
+  "op": "or",
+  "conditions": [
+    {
+      "type": "edge",
+      "subject_id": "ketchup_bottle_1_f31b",
+      "relation": "in",
+      "target_id": "takeaway_bag_0074"
+    },
+    {
+      "type": "edge",
+      "subject_id": "kid_meal_toy_1abe",
+      "relation": "in",
+      "target_id": "takeaway_bag_0074"
+    }
+  ]
+}

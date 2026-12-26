@@ -419,6 +419,7 @@ def main() -> int:
             )
             return build_episode_condition_evaluator(
                 episode,
+                task_dir=task_dir,
                 config=TaskEvaluatorConfig(
                     goal_consecutive_steps=max(int(args.goal_consecutive_steps), 1),
                     fail_consecutive_steps=max(int(args.fail_consecutive_steps), 1),

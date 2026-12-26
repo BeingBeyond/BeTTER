@@ -711,7 +711,9 @@ def _jacobian_for_link(robot, link_name: str, arm_joint_names: list[str]) -> np.
 
     dof_names = robot._get_dof_names(articulation)
     joint_indices = [dof_names.index(name) for name in arm_joint_names]
-    link_jacobian = jacobians_np[0, link_index]
+    # Fixed-base articulations omit root body 0 from get_jacobians()
+    jacobian_link_index = max(link_index - 1, 0) if jacobians_np.shape[1] == len(body_names) - 1 else link_index
+    link_jacobian = jacobians_np[0, jacobian_link_index]
     arm_jacobian = link_jacobian[:, joint_indices]
     if arm_jacobian.shape != (6, len(arm_joint_names)):
         raise RuntimeError(

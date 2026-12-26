@@ -1,6 +1,7 @@
 variation_id: TV-04
 extends: BASE
 enabled: true
+instruction: Pack an apple for lunch
 remove_goal_objects:
 - banana_1_770f
 - orange_1_10f8

@@ -1,5 +1,7 @@
 # Retrieval Server
 
+> **Note (Optional / Reference Utility):** This retrieval service is only needed if you want to search for new Objaverse meshes via the optional Assets Editor. It is not required to run the 3 released diagnostic tasks or policy evaluation.
+
 The retrieval server provides the asset-retrieval backend used by the BeTTER asset workflow.
 
 ## What it is for

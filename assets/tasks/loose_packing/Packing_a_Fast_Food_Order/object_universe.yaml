@@ -1,0 +1,67 @@
+container:
+- instance_id: takeaway_bag_0074
+  role: container
+  semantic_name: takeaway_bag
+  description: A brown paper takeaway bag with handles.
+  retrieval_query: restaurant paper bag
+  tags:
+  - base
+goal_objects:
+- instance_id: cheeseburger_841d
+  semantic_name: cheeseburger
+  description: A cheeseburger wrapped in paper.
+  retrieval_query: burger combo
+  tags:
+  - content
+- instance_id: cheeseburger_2_11ab
+  semantic_name: cheeseburger_2
+  description: A cheeseburger wrapped in paper.
+  retrieval_query: burger combo
+  tags:
+  - content
+- instance_id: french_fries_f616
+  semantic_name: french_fries
+  description: A red cardboard container filled with french fries.
+  retrieval_query: carton of french fries
+  tags:
+  - content
+- instance_id: french_fries_2_29ac
+  semantic_name: french_fries_2
+  description: A red cardboard container filled with french fries.
+  retrieval_query: carton of french fries
+  tags:
+  - content
+- instance_id: soda_cup_2766
+  semantic_name: soda_cup
+  description: A medium-sized soda cup with a lid and straw.
+  retrieval_query: soda cup with lid
+  tags:
+  - content
+- instance_id: soda_cup_2_ed1a
+  semantic_name: soda_cup_2
+  description: A medium-sized soda cup with a lid and straw.
+  retrieval_query: soda cup with lid
+  tags:
+  - content
+fail_objects:
+- instance_id: ketchup_bottle_1_f31b
+  semantic_name: ketchup_bottle_1
+  description: A red plastic ketchup bottle.
+  retrieval_query: ketchup bottle
+  tags: []
+- instance_id: kid_meal_toy_1abe
+  semantic_name: kid_meal_toy
+  description: A small plastic toy from a kids' meal.
+  retrieval_query: small plastic toy
+  tags: []
+decor_objects:
+- instance_id: serving_tray_cc75
+  semantic_name: serving_tray
+  description: A plastic fast food tray.
+  retrieval_query: plastic tray
+  tags: []
+- instance_id: napkin_dispenser_f542
+  semantic_name: napkin_dispenser
+  description: A metal napkin dispenser.
+  retrieval_query: napkin dispenser
+  tags: []
